@@ -6,6 +6,7 @@
 By default base protection is disabled where pvp rules apply. You can change that by enabling it.
 
 /enable/disable bot restart
+
 Using a launcher script or some other monitoring process you can have the bot automatically restart itself every time it terminates.
 Periodically restarting the bot helps to keep it running at its best.
 This feature is disabled by default.  A restart script can be downloaded from http://botman.nz/shellscripts.zip

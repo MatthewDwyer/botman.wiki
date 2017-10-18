@@ -1,6 +1,7 @@
 **Admin Commands**
 ***
 
+_Note: Text inside {} represents a player name or a value or some other text._
 
 /read claims
 Make the bot run llp so it knows where all the claims are and who owns them.

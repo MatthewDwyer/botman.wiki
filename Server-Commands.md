@@ -2,11 +2,11 @@
 ***
 
 
-/enable/disable pvp protect
+_/enable/disable pvp protect_
 
 By default base protection is disabled where pvp rules apply. You can change that by enabling it.
 
-/enable/disable bot restart
+_/enable/disable bot restart_
 
 Using a launcher script or some other monitoring process you can have the bot automatically restart itself every time it terminates.
 Periodically restarting the bot helps to keep it running at its best.
